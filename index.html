@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <meta name="description" content="Welcome to my clean, minimalist portfolio.">
+    <link rel="stylesheet" href="style.css?v=22">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section" style="position: relative; max-width: 1450px; width: 100%;">
+        <!-- Large Absolute Profile Image (Behind the text) -->
+        <div style="position: absolute; left: 50%; bottom: 0; transform: translateX(-50%) translateY(140px); width: 100%; max-width: 720px; display: flex; justify-content: center; align-items: center; z-index: 1; pointer-events: none; transition: var(--transition);" onmouseover="this.style.transform='translateX(-50%) translateY(140px) scale(1.02)'" onmouseout="this.style.transform='translateX(-50%) translateY(140px) scale(1)'">
+            <img src="profile.png" alt="Rosi Windi C" style="width: 100%; height: auto; display: block; filter: drop-shadow(0 20px 50px rgba(0,0,0,0.05));" onerror="this.src='profile.svg';">
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; justify-content: space-between; margin-top: 50px; width: 100%; position: relative; z-index: 2;">
+            <!-- Left Column: Title & Call-to-Actions (swapped) -->
+            <div class="hero-left" style="flex: 0 1 40%; max-width: 40%; min-width: 280px; text-align: left; display: flex; flex-direction: column; align-items: flex-start; gap: 2rem; justify-content: center;">
+                <h1 style="font-size: clamp(2.5rem, 4.5vw, 4.2rem); line-height: 1.1; margin: 0;">Creative Developer & <br><span id="dynamic-designer" style="color: var(--text-secondary); transition: font-family 0.2s ease; display: inline-block;">Designer.</span></h1>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="projects.html" class="btn btn-primary" style="padding: 0.75rem 1.6rem; font-size: 0.95rem;">View Projects</a>
+                    <a href="contact.html" class="btn btn-primary" style="padding: 0.75rem 1.6rem; font-size: 0.95rem;">Get in Touch</a>
+                </div>
+            </div>
+
+            <!-- Right Column: Greeting & Description (swapped) -->
+            <div class="hero-right" style="flex: 0 1 35%; max-width: 35%; min-width: 280px; text-align: left; display: flex; flex-direction: column; gap: 1.5rem; justify-content: center;">
+                <p style="color: var(--text-secondary); margin-bottom: 0; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; font-size: 1.1rem;">Hello, I am Rosi Windi C</p>
+                <p style="font-size: clamp(1.05rem, 1.8vw, 1.35rem); margin: 0; line-height: 1.6; color: var(--text-primary); font-weight: 400; text-align: justify;">I design digital experiences that are not only sleek and elegant, but also meaningful and memorable. My approach remains focused on creativity and the user’s needs.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=22"></script>
+</body>
+</html>
